@@ -61,28 +61,6 @@
 
 ---
 
-### 🐍 My contributions
-
-<div align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/gDorigon/gDorigon/snake-output/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/gDorigon/gDorigon/snake-output/github-contribution-grid-snake.svg"
-    />
-    <img
-      width="100%"
-      src="https://raw.githubusercontent.com/gDorigon/gDorigon/snake-output/github-contribution-grid-snake.svg"
-      alt="GitHub contribution snake"
-    />
-  </picture>
-</div>
-
----
-
 ### 📊 This week I spent my time on
 
 <!--START_SECTION:waka-->
